@@ -1,0 +1,126 @@
+
+@font-face {
+    font-family: 'Young Serif';
+    src: url(/assets/fonts/young-serif/YoungSerif-Regular.ttf);
+}
+
+@font-face {
+    font-family: 'Outfit';
+    src: url(/assets/fonts/outfit/Outfit-VariableFont_wght.ttf);
+}
+
+:root {
+    --White: hsl(0, 0%, 100%);
+    --Stone-100: hsl(30, 54%, 90%);
+    --Stone-150: hsl(30, 18%, 87%);
+    --Stone-600: hsl(30, 10%, 34%);
+    --Stone-900: hsl(24, 5%, 18%);
+    --Brown-800: hsl(14, 45%, 36%);
+    --Rose-800: hsl(332, 51%, 32%);
+    --Rose-50: hsl(330, 100%, 98%);
+    --spacing: 30px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: 'Outfit';
+    font-weight: 400;
+    background: var(--Stone-100);
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 100px 0;
+    color: var(--Stone-600);
+}
+
+.container {
+    background: var(--White);
+    box-sizing: border-box;
+    max-width: 750px;
+    min-height: 95vh;
+    border-radius: 25px;
+    overflow: hidden;
+    padding: 25px 50px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing)
+}
+
+.highlight-box {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: var(--Rose-50);
+    padding: var(--spacing);
+}
+
+.highlight-box h2,
+.highlight-box li::marker {
+    color: var(--Rose-800);
+}
+
+.highlight-box h2 {
+    font-size: 1.1rem;
+}
+
+img {
+    width: 100%;
+}
+
+h1,
+h2 {
+    font-family: 'Young Serif';
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: var(--Stone-900);
+    font-weight: 400;
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: var(--Brown-800);
+    font-weight: 400;
+}
+
+ul, ol {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-left: 17px;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing);
+}
+
+.container section:not(:first-of-type) {
+    padding-top: var(--spacing);
+    border-top: 1px solid var(--Stone-150);
+}
+
+table {
+    border-collapse: collapse;
+}
+
+tr {
+    border-bottom: 1px solid var(--Stone-150);
+}
+
+td {
+    padding: 10px 30px;
+}
+
+tr td:nth-child(2) {
+    font-weight: bold;
+    color: var(--Brown-800)
+}
