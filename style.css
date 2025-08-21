@@ -97,6 +97,10 @@ ul, ol {
     margin-left: 17px;
 }
 
+li::marker {
+    color: var(--Brown-800);
+}
+
 section {
     display: flex;
     flex-direction: column;
@@ -112,7 +116,7 @@ table {
     border-collapse: collapse;
 }
 
-tr {
+tr:not(:last-of-type) {
     border-bottom: 1px solid var(--Stone-150);
 }
 
